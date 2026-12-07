@@ -1,0 +1,157 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "c9c46f2cb612537583eb",
+  "position": {
+    "x": 648,
+    "y": 112,
+    "z": 200,
+    "height": 574,
+    "width": 608,
+    "tabOrder": 200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Pronosticos"
+                    }
+                  },
+                  "Property": "anio_mes"
+                }
+              },
+              "queryRef": "Mineria_Pronosticos.anio_mes",
+              "nativeQueryRef": "anio_mes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Pronosticos"
+                    }
+                  },
+                  "Property": "modelo"
+                }
+              },
+              "queryRef": "Mineria_Pronosticos.modelo",
+              "nativeQueryRef": "modelo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Pronosticos"
+                    }
+                  },
+                  "Property": "tipo_periodo"
+                }
+              },
+              "queryRef": "Mineria_Pronosticos.tipo_periodo",
+              "nativeQueryRef": "tipo_periodo"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Pronosticos"
+                    }
+                  },
+                  "Property": "Atenciones registradas"
+                }
+              },
+              "queryRef": "Mineria_Pronosticos.Atenciones registradas",
+              "nativeQueryRef": "Atenciones registradas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Pronosticos"
+                    }
+                  },
+                  "Property": "Atenciones pronosticadas"
+                }
+              },
+              "queryRef": "Mineria_Pronosticos.Atenciones pronosticadas",
+              "nativeQueryRef": "Atenciones pronosticadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Pronosticos"
+                    }
+                  },
+                  "Property": "Límite inferior 95 %"
+                }
+              },
+              "queryRef": "Mineria_Pronosticos.Límite inferior 95 %",
+              "nativeQueryRef": "Límite inferior 95 %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Pronosticos"
+                    }
+                  },
+                  "Property": "Límite superior 95 %"
+                }
+              },
+              "queryRef": "Mineria_Pronosticos.Límite superior 95 %",
+              "nativeQueryRef": "Límite superior 95 %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Pronosticos"
+                    }
+                  },
+                  "Property": "RMSE en prueba"
+                }
+              },
+              "queryRef": "Mineria_Pronosticos.RMSE en prueba",
+              "nativeQueryRef": "RMSE en prueba"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Prueba y proyección con intervalos'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

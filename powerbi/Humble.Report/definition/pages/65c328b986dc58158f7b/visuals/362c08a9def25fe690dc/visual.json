@@ -1,0 +1,73 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "362c08a9def25fe690dc",
+  "position": {
+    "x": 648,
+    "y": 112,
+    "z": 200,
+    "height": 574,
+    "width": 608,
+    "tabOrder": 200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Procedimiento"
+                    }
+                  },
+                  "Property": "snomed_description"
+                }
+              },
+              "queryRef": "Dim_Procedimiento.snomed_description",
+              "nativeQueryRef": "snomed_description"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Procedimientos"
+                    }
+                  },
+                  "Property": "Costo de procedimientos (USD)"
+                }
+              },
+              "queryRef": "Fact_Procedimientos.Costo de procedimientos (USD)",
+              "nativeQueryRef": "Costo de procedimientos (USD)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Costo por procedimiento'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

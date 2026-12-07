@@ -1,0 +1,135 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "a5ae1b10beb05131b71a",
+  "position": {
+    "x": 590,
+    "y": 218,
+    "z": 600,
+    "height": 476,
+    "width": 666,
+    "tabOrder": 600
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Tipo_Atencion"
+                    }
+                  },
+                  "Property": "encounter_class"
+                }
+              },
+              "queryRef": "Dim_Tipo_Atencion.encounter_class",
+              "nativeQueryRef": "encounter_class",
+              "displayName": "Clase"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Atenciones"
+                    }
+                  },
+                  "Property": "Atenciones"
+                }
+              },
+              "queryRef": "Fact_Atenciones.Atenciones",
+              "nativeQueryRef": "Atenciones"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Atenciones"
+                    }
+                  },
+                  "Property": "Reclamos (USD)"
+                }
+              },
+              "queryRef": "Fact_Atenciones.Reclamos (USD)",
+              "nativeQueryRef": "Reclamos (USD)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Atenciones"
+                    }
+                  },
+                  "Property": "Saldo sin cobertura (USD)"
+                }
+              },
+              "queryRef": "Fact_Atenciones.Saldo sin cobertura (USD)",
+              "nativeQueryRef": "Saldo sin cobertura (USD)",
+              "displayName": "Saldo s/cob. (USD)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Atenciones"
+                    }
+                  },
+                  "Property": "Tasa de cobertura insuficiente"
+                }
+              },
+              "queryRef": "Fact_Atenciones.Tasa de cobertura insuficiente",
+              "nativeQueryRef": "Tasa de cobertura insuficiente",
+              "displayName": "Tasa riesgo (%)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Fact_Atenciones"
+                  }
+                },
+                "Property": "Atenciones"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Indicadores por clase de atención'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

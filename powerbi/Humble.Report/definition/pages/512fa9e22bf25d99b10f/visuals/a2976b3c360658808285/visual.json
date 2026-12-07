@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "a2976b3c360658808285",
+  "position": {
+    "x": 648,
+    "y": 112,
+    "z": 200,
+    "height": 574,
+    "width": 608,
+    "tabOrder": 200
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Fecha"
+                    }
+                  },
+                  "Property": "es_feriado"
+                }
+              },
+              "queryRef": "Dim_Fecha.es_feriado",
+              "nativeQueryRef": "es_feriado"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Atenciones"
+                    }
+                  },
+                  "Property": "Atenciones"
+                }
+              },
+              "queryRef": "Fact_Atenciones.Atenciones",
+              "nativeQueryRef": "Atenciones"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Atenciones según condición de feriado'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

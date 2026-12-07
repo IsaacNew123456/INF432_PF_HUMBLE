@@ -1,0 +1,110 @@
+// ============================================================================
+// INF432 · Proyecto Final · Grupo Humble
+// Archivo: Medidas_DAX.dax
+// Modelo: Exclusivamente tablas del esquema gold (DW_Humble_Salud)
+// ============================================================================
+
+// --- 1. KPIs Generales y Capacidad (Decisión D1) ---
+Total Atenciones =
+COUNTROWS ( 'gold Fact_Atenciones' )
+
+Total Procedimientos =
+COUNTROWS ( 'gold Fact_Procedimientos' )
+
+Costo Total Reclamos =
+SUM ( 'gold Fact_Atenciones'[costo_total_reclamo] )
+
+Costo Promedio por Atención =
+DIVIDE ( [Costo Total Reclamos], [Total Atenciones], 0 )
+
+Atenciones Mes Anterior =
+CALCULATE ( [Total Atenciones], DATEADD ( 'gold Dim_Fecha'[fecha], -1, MONTH ) )
+
+Variación Mensual Atenciones (%) =
+DIVIDE ( [Total Atenciones] - [Atenciones Mes Anterior], [Atenciones Mes Anterior], 0 )
+
+Media Móvil 3M Atenciones =
+AVERAGEX (
+    DATESINPERIOD ( 'gold Dim_Fecha'[fecha], LASTDATE ( 'gold Dim_Fecha'[fecha] ), -3, MONTH ),
+    [Total Atenciones]
+)
+
+// --- 2. Convenios y Riesgo Financiero (Decisión D3) ---
+Cobertura Total Aseguradoras =
+SUM ( 'gold Fact_Atenciones'[cobertura_aseguradora] )
+
+Saldo No Cubierto =
+SUM ( 'gold Fact_Atenciones'[saldo_no_cubierto] )
+
+Porcentaje Cobertura Ponderado =
+DIVIDE ( [Cobertura Total Aseguradoras], [Costo Total Reclamos], 0 )
+
+Atenciones en Riesgo Financiero =
+CALCULATE (
+    [Total Atenciones],
+    'gold Fact_Atenciones'[tiene_riesgo_financiero] = 1
+)
+
+Tasa Riesgo Financiero (%) =
+DIVIDE ( [Atenciones en Riesgo Financiero], [Total Atenciones], 0 )
+
+// --- 3. Segmentación de Pacientes K-Means (Decisión D2) ---
+Pacientes Únicos =
+DISTINCTCOUNT ( 'gold Fact_Atenciones'[paciente_sk] )
+
+Pacientes Prioridad Alta =
+CALCULATE (
+    COUNTROWS ( 'gold Mineria_Segmentacion_Pacientes' ),
+    'gold Mineria_Segmentacion_Pacientes'[prioridad_clinica] = "Alta"
+)
+
+Gasto Segmento Alto Impacto (%) =
+DIVIDE (
+    CALCULATE (
+        SUM ( 'gold Mineria_Segmentacion_Pacientes'[costo_total_acumulado] ),
+        'gold Mineria_Segmentacion_Pacientes'[prioridad_clinica] = "Alta"
+    ),
+    SUM ( 'gold Mineria_Segmentacion_Pacientes'[costo_total_acumulado] ),
+    0
+)
+
+// --- 4. Pronósticos Prophet vs ARIMA (Decisión D1) ---
+Pronóstico Modelo Ganador =
+CALCULATE (
+    AVERAGE ( 'gold Mineria_Pronosticos'[valor_predicho] ),
+    'gold Mineria_Pronosticos'[es_modelo_ganador] = TRUE ()
+)
+
+Límite Inferior IC95 =
+CALCULATE (
+    AVERAGE ( 'gold Mineria_Pronosticos'[limite_inferior_95] ),
+    'gold Mineria_Pronosticos'[es_modelo_ganador] = TRUE ()
+)
+
+Límite Superior IC95 =
+CALCULATE (
+    AVERAGE ( 'gold Mineria_Pronosticos'[limite_superior_95] ),
+    'gold Mineria_Pronosticos'[es_modelo_ganador] = TRUE ()
+)
+
+Pronóstico Prophet =
+CALCULATE (
+    AVERAGE ( 'gold Mineria_Pronosticos'[valor_predicho] ),
+    'gold Mineria_Pronosticos'[modelo] = "Prophet"
+)
+
+Pronóstico ARIMA =
+CALCULATE (
+    AVERAGE ( 'gold Mineria_Pronosticos'[valor_predicho] ),
+    'gold Mineria_Pronosticos'[modelo] = "ARIMA"
+)
+
+// --- 5. Clasificador Árbol de Decisión (Decisión D3) ---
+Atenciones Alerta Alta (Modelo) =
+CALCULATE (
+    COUNTROWS ( 'gold Mineria_Riesgo_Financiero' ),
+    'gold Mineria_Riesgo_Financiero'[nivel_alerta] = "Alto"
+)
+
+Exactitud Clasificador =
+AVERAGE ( 'gold Mineria_Riesgo_Financiero'[accuracy_modelo] )

@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "e5ba2a25950856f8a659",
+  "position": {
+    "x": 24,
+    "y": 112,
+    "z": 100,
+    "height": 574,
+    "width": 608,
+    "tabOrder": 100
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Aseguradora"
+                    }
+                  },
+                  "Property": "payer_name"
+                }
+              },
+              "queryRef": "Dim_Aseguradora.payer_name",
+              "nativeQueryRef": "payer_name"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Atenciones"
+                    }
+                  },
+                  "Property": "Tasa de cobertura insuficiente"
+                }
+              },
+              "queryRef": "Fact_Atenciones.Tasa de cobertura insuficiente",
+              "nativeQueryRef": "Tasa de cobertura insuficiente"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cobertura insuficiente por aseguradora'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

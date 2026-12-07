@@ -1,0 +1,1072 @@
+{
+  "name": "Humble",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "es-BO",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Dim_Fecha",
+        "columns": [
+          {
+            "name": "fecha_sk",
+            "sourceColumn": "fecha_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "fecha",
+            "sourceColumn": "fecha",
+            "dataType": "dateTime",
+            "summarizeBy": "none",
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "anio",
+            "sourceColumn": "anio",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "trimestre",
+            "sourceColumn": "trimestre",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "mes",
+            "sourceColumn": "mes",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nombre_mes",
+            "sourceColumn": "nombre_mes",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "anio_mes",
+            "sourceColumn": "anio_mes",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dia_mes",
+            "sourceColumn": "dia_mes",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dia_semana",
+            "sourceColumn": "dia_semana",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nombre_dia",
+            "sourceColumn": "nombre_dia",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "es_fin_de_semana",
+            "sourceColumn": "es_fin_de_semana",
+            "dataType": "boolean",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "es_feriado",
+            "sourceColumn": "es_feriado",
+            "dataType": "boolean",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nombre_feriado",
+            "sourceColumn": "nombre_feriado",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "temp_mean_c",
+            "sourceColumn": "temp_mean_c",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "precip_mm",
+            "sourceColumn": "precip_mm",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "snow_cm",
+            "sourceColumn": "snow_cm",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "condicion_climatica",
+            "sourceColumn": "condicion_climatica",
+            "dataType": "string",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Fecha",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fuente = Sql.Database(\".\\SQLEXPRESS\", \"DW_Humble_Final\", [CreateNavigationProperties = false, MaxDegreeOfParallelism = 1]),",
+                "    Tabla = Fuente{[Schema=\"gold\", Item=\"Dim_Fecha\"]}[Data],",
+                "    Datos = Table.SelectColumns(Tabla, {\"fecha_sk\", \"fecha\", \"anio\", \"trimestre\", \"mes\", \"nombre_mes\", \"anio_mes\", \"dia_mes\", \"dia_semana\", \"nombre_dia\", \"es_fin_de_semana\", \"es_feriado\", \"nombre_feriado\", \"temp_mean_c\", \"precip_mm\", \"snow_cm\", \"condicion_climatica\"})",
+                "in",
+                "    Datos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dim_Paciente",
+        "columns": [
+          {
+            "name": "paciente_sk",
+            "sourceColumn": "paciente_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "patient_code",
+            "sourceColumn": "patient_code",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_deceased",
+            "sourceColumn": "is_deceased",
+            "dataType": "boolean",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "marital_status",
+            "sourceColumn": "marital_status",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "race",
+            "sourceColumn": "race",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ethnicity",
+            "sourceColumn": "ethnicity",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "gender",
+            "sourceColumn": "gender",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "city",
+            "sourceColumn": "city",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "county",
+            "sourceColumn": "county",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "zip_code",
+            "sourceColumn": "zip_code",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "grupo_etario",
+            "sourceColumn": "grupo_etario",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fecha_inicio_vigencia",
+            "sourceColumn": "fecha_inicio_vigencia",
+            "dataType": "dateTime",
+            "summarizeBy": "none",
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "fecha_fin_vigencia",
+            "sourceColumn": "fecha_fin_vigencia",
+            "dataType": "dateTime",
+            "summarizeBy": "none",
+            "formatString": "yyyy-MM-dd"
+          },
+          {
+            "name": "es_vigente",
+            "sourceColumn": "es_vigente",
+            "dataType": "boolean",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Paciente",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fuente = Sql.Database(\".\\SQLEXPRESS\", \"DW_Humble_Final\", [CreateNavigationProperties = false, MaxDegreeOfParallelism = 1]),",
+                "    Tabla = Fuente{[Schema=\"gold\", Item=\"Dim_Paciente\"]}[Data],",
+                "    Datos = Table.SelectColumns(Tabla, {\"paciente_sk\", \"patient_code\", \"is_deceased\", \"marital_status\", \"race\", \"ethnicity\", \"gender\", \"city\", \"county\", \"zip_code\", \"grupo_etario\", \"fecha_inicio_vigencia\", \"fecha_fin_vigencia\", \"es_vigente\"})",
+                "in",
+                "    Datos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dim_Aseguradora",
+        "columns": [
+          {
+            "name": "aseguradora_sk",
+            "sourceColumn": "aseguradora_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "payer_id",
+            "sourceColumn": "payer_id",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "payer_name",
+            "sourceColumn": "payer_name",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "payer_type",
+            "sourceColumn": "payer_type",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "city",
+            "sourceColumn": "city",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "state_hq",
+            "sourceColumn": "state_hq",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "zip_code",
+            "sourceColumn": "zip_code",
+            "dataType": "string",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Aseguradora",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fuente = Sql.Database(\".\\SQLEXPRESS\", \"DW_Humble_Final\", [CreateNavigationProperties = false, MaxDegreeOfParallelism = 1]),",
+                "    Tabla = Fuente{[Schema=\"gold\", Item=\"Dim_Aseguradora\"]}[Data],",
+                "    Datos = Table.SelectColumns(Tabla, {\"aseguradora_sk\", \"payer_id\", \"payer_name\", \"payer_type\", \"city\", \"state_hq\", \"zip_code\"})",
+                "in",
+                "    Datos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dim_Tipo_Atencion",
+        "columns": [
+          {
+            "name": "tipo_atencion_sk",
+            "sourceColumn": "tipo_atencion_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "clave_negocio",
+            "sourceColumn": "clave_negocio",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "encounter_class",
+            "sourceColumn": "encounter_class",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "snomed_code",
+            "sourceColumn": "snomed_code",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "snomed_description",
+            "sourceColumn": "snomed_description",
+            "dataType": "string",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Tipo_Atencion",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fuente = Sql.Database(\".\\SQLEXPRESS\", \"DW_Humble_Final\", [CreateNavigationProperties = false, MaxDegreeOfParallelism = 1]),",
+                "    Tabla = Fuente{[Schema=\"gold\", Item=\"Dim_Tipo_Atencion\"]}[Data],",
+                "    Datos = Table.SelectColumns(Tabla, {\"tipo_atencion_sk\", \"clave_negocio\", \"encounter_class\", \"snomed_code\", \"snomed_description\"})",
+                "in",
+                "    Datos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dim_Procedimiento",
+        "columns": [
+          {
+            "name": "procedimiento_sk",
+            "sourceColumn": "procedimiento_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "snomed_code",
+            "sourceColumn": "snomed_code",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "snomed_description",
+            "sourceColumn": "snomed_description",
+            "dataType": "string",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Procedimiento",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fuente = Sql.Database(\".\\SQLEXPRESS\", \"DW_Humble_Final\", [CreateNavigationProperties = false, MaxDegreeOfParallelism = 1]),",
+                "    Tabla = Fuente{[Schema=\"gold\", Item=\"Dim_Procedimiento\"]}[Data],",
+                "    Datos = Table.SelectColumns(Tabla, {\"procedimiento_sk\", \"snomed_code\", \"snomed_description\"})",
+                "in",
+                "    Datos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dim_Organizacion",
+        "columns": [
+          {
+            "name": "organizacion_sk",
+            "sourceColumn": "organizacion_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "organization_id",
+            "sourceColumn": "organization_id",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "org_name",
+            "sourceColumn": "org_name",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "city",
+            "sourceColumn": "city",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "zip_code",
+            "sourceColumn": "zip_code",
+            "dataType": "string",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Organizacion",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fuente = Sql.Database(\".\\SQLEXPRESS\", \"DW_Humble_Final\", [CreateNavigationProperties = false, MaxDegreeOfParallelism = 1]),",
+                "    Tabla = Fuente{[Schema=\"gold\", Item=\"Dim_Organizacion\"]}[Data],",
+                "    Datos = Table.SelectColumns(Tabla, {\"organizacion_sk\", \"organization_id\", \"org_name\", \"city\", \"zip_code\"})",
+                "in",
+                "    Datos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fact_Atenciones",
+        "columns": [
+          {
+            "name": "atencion_sk",
+            "sourceColumn": "atencion_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "fecha_sk",
+            "sourceColumn": "fecha_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "paciente_sk",
+            "sourceColumn": "paciente_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "aseguradora_sk",
+            "sourceColumn": "aseguradora_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "tipo_atencion_sk",
+            "sourceColumn": "tipo_atencion_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "organizacion_sk",
+            "sourceColumn": "organizacion_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "duracion_minutos",
+            "sourceColumn": "duracion_minutos",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "costo_base",
+            "sourceColumn": "costo_base",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "costo_total_reclamo",
+            "sourceColumn": "costo_total_reclamo",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cobertura_aseguradora",
+            "sourceColumn": "cobertura_aseguradora",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "saldo_no_cubierto",
+            "sourceColumn": "saldo_no_cubierto",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "porcentaje_cobertura",
+            "sourceColumn": "porcentaje_cobertura",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "tiene_riesgo_financiero",
+            "sourceColumn": "tiene_riesgo_financiero",
+            "dataType": "boolean",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "reason_code",
+            "sourceColumn": "reason_code",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "reason_description",
+            "sourceColumn": "reason_description",
+            "dataType": "string",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Fact_Atenciones",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fuente = Sql.Database(\".\\SQLEXPRESS\", \"DW_Humble_Final\", [CreateNavigationProperties = false, MaxDegreeOfParallelism = 1]),",
+                "    Tabla = Fuente{[Schema=\"gold\", Item=\"Fact_Atenciones\"]}[Data],",
+                "    Datos = Table.SelectColumns(Tabla, {\"atencion_sk\", \"fecha_sk\", \"paciente_sk\", \"aseguradora_sk\", \"tipo_atencion_sk\", \"organizacion_sk\", \"duracion_minutos\", \"costo_base\", \"costo_total_reclamo\", \"cobertura_aseguradora\", \"saldo_no_cubierto\", \"porcentaje_cobertura\", \"tiene_riesgo_financiero\", \"reason_code\", \"reason_description\"})",
+                "in",
+                "    Datos"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Atenciones",
+            "expression": "COUNTROWS(Fact_Atenciones)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Reclamos (USD)",
+            "expression": "SUM(Fact_Atenciones[costo_total_reclamo])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Saldo sin cobertura (USD)",
+            "expression": "SUM(Fact_Atenciones[saldo_no_cubierto])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Tasa de cobertura insuficiente",
+            "expression": "DIVIDE(CALCULATE(COUNTROWS(Fact_Atenciones), Fact_Atenciones[tiene_riesgo_financiero] = TRUE()), COUNTROWS(Fact_Atenciones))",
+            "formatString": "0.0%"
+          }
+        ]
+      },
+      {
+        "name": "Fact_Procedimientos",
+        "columns": [
+          {
+            "name": "procedimiento_hecho_sk",
+            "sourceColumn": "procedimiento_hecho_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "fecha_sk",
+            "sourceColumn": "fecha_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "paciente_sk",
+            "sourceColumn": "paciente_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "procedimiento_sk",
+            "sourceColumn": "procedimiento_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "aseguradora_sk",
+            "sourceColumn": "aseguradora_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "organizacion_sk",
+            "sourceColumn": "organizacion_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "duracion_minutos",
+            "sourceColumn": "duracion_minutos",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "costo_base",
+            "sourceColumn": "costo_base",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Fact_Procedimientos",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fuente = Sql.Database(\".\\SQLEXPRESS\", \"DW_Humble_Final\", [CreateNavigationProperties = false, MaxDegreeOfParallelism = 1]),",
+                "    Tabla = Fuente{[Schema=\"gold\", Item=\"Fact_Procedimientos\"]}[Data],",
+                "    Datos = Table.SelectColumns(Tabla, {\"procedimiento_hecho_sk\", \"fecha_sk\", \"paciente_sk\", \"procedimiento_sk\", \"aseguradora_sk\", \"organizacion_sk\", \"duracion_minutos\", \"costo_base\"})",
+                "in",
+                "    Datos"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Costo de procedimientos (USD)",
+            "expression": "SUM(Fact_Procedimientos[costo_base])",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "Mineria_Pronosticos",
+        "columns": [
+          {
+            "name": "id_pronostico",
+            "sourceColumn": "id_pronostico",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fecha_sk",
+            "sourceColumn": "fecha_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "anio_mes",
+            "sourceColumn": "anio_mes",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "modelo",
+            "sourceColumn": "modelo",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "tipo_periodo",
+            "sourceColumn": "tipo_periodo",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "valor_real",
+            "sourceColumn": "valor_real",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "valor_predicho",
+            "sourceColumn": "valor_predicho",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "limite_inferior_95",
+            "sourceColumn": "limite_inferior_95",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "limite_superior_95",
+            "sourceColumn": "limite_superior_95",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rmse_prueba",
+            "sourceColumn": "rmse_prueba",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "mape_prueba",
+            "sourceColumn": "mape_prueba",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "es_modelo_ganador",
+            "sourceColumn": "es_modelo_ganador",
+            "dataType": "boolean",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Mineria_Pronosticos",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fuente = Sql.Database(\".\\SQLEXPRESS\", \"DW_Humble_Final\", [CreateNavigationProperties = false, MaxDegreeOfParallelism = 1]),",
+                "    Tabla = Fuente{[Schema=\"gold\", Item=\"Mineria_Pronosticos\"]}[Data],",
+                "    Datos = Table.SelectColumns(Tabla, {\"id_pronostico\", \"fecha_sk\", \"anio_mes\", \"modelo\", \"tipo_periodo\", \"valor_real\", \"valor_predicho\", \"limite_inferior_95\", \"limite_superior_95\", \"rmse_prueba\", \"mape_prueba\", \"es_modelo_ganador\"})",
+                "in",
+                "    Datos"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Atenciones registradas",
+            "expression": "MAX(Mineria_Pronosticos[valor_real])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Atenciones pronosticadas",
+            "expression": "MAX(Mineria_Pronosticos[valor_predicho])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Límite inferior 95 %",
+            "expression": "MAX(Mineria_Pronosticos[limite_inferior_95])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Límite superior 95 %",
+            "expression": "MAX(Mineria_Pronosticos[limite_superior_95])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "RMSE en prueba",
+            "expression": "MAX(Mineria_Pronosticos[rmse_prueba])",
+            "formatString": "0.00"
+          }
+        ]
+      },
+      {
+        "name": "Mineria_Segmentacion_Pacientes",
+        "columns": [
+          {
+            "name": "paciente_sk",
+            "sourceColumn": "paciente_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "total_atenciones",
+            "sourceColumn": "total_atenciones",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "atenciones_emergencia",
+            "sourceColumn": "atenciones_emergencia",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "costo_total_acumulado",
+            "sourceColumn": "costo_total_acumulado",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cobertura_promedio_pct",
+            "sourceColumn": "cobertura_promedio_pct",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "diversidad_procedimientos",
+            "sourceColumn": "diversidad_procedimientos",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cluster_id",
+            "sourceColumn": "cluster_id",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nombre_segmento",
+            "sourceColumn": "nombre_segmento",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "prioridad_clinica",
+            "sourceColumn": "prioridad_clinica",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "silhouette_score",
+            "sourceColumn": "silhouette_score",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Mineria_Segmentacion_Pacientes",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fuente = Sql.Database(\".\\SQLEXPRESS\", \"DW_Humble_Final\", [CreateNavigationProperties = false, MaxDegreeOfParallelism = 1]),",
+                "    Tabla = Fuente{[Schema=\"gold\", Item=\"Mineria_Segmentacion_Pacientes\"]}[Data],",
+                "    Datos = Table.SelectColumns(Tabla, {\"paciente_sk\", \"total_atenciones\", \"atenciones_emergencia\", \"costo_total_acumulado\", \"cobertura_promedio_pct\", \"diversidad_procedimientos\", \"cluster_id\", \"nombre_segmento\", \"prioridad_clinica\", \"silhouette_score\"})",
+                "in",
+                "    Datos"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Pacientes",
+            "expression": "COUNTROWS(Mineria_Segmentacion_Pacientes)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Reclamos por segmento (USD)",
+            "expression": "SUM(Mineria_Segmentacion_Pacientes[costo_total_acumulado])",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "Mineria_Riesgo_Financiero",
+        "columns": [
+          {
+            "name": "atencion_sk",
+            "sourceColumn": "atencion_sk",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "conjunto",
+            "sourceColumn": "conjunto",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "clase_real",
+            "sourceColumn": "clase_real",
+            "dataType": "boolean",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "clase_predicha",
+            "sourceColumn": "clase_predicha",
+            "dataType": "boolean",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "probabilidad_riesgo",
+            "sourceColumn": "probabilidad_riesgo",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nivel_alerta",
+            "sourceColumn": "nivel_alerta",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "accuracy_modelo",
+            "sourceColumn": "accuracy_modelo",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "f1_modelo",
+            "sourceColumn": "f1_modelo",
+            "dataType": "decimal",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Mineria_Riesgo_Financiero",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fuente = Sql.Database(\".\\SQLEXPRESS\", \"DW_Humble_Final\", [CreateNavigationProperties = false, MaxDegreeOfParallelism = 1]),",
+                "    Tabla = Fuente{[Schema=\"gold\", Item=\"Mineria_Riesgo_Financiero\"]}[Data],",
+                "    Datos = Table.SelectColumns(Tabla, {\"atencion_sk\", \"conjunto\", \"clase_real\", \"clase_predicha\", \"probabilidad_riesgo\", \"nivel_alerta\", \"accuracy_modelo\", \"f1_modelo\"})",
+                "in",
+                "    Datos"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Atenciones de prueba",
+            "expression": "CALCULATE(COUNTROWS(Mineria_Riesgo_Financiero), Mineria_Riesgo_Financiero[conjunto] = \"Prueba\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "F1 en prueba",
+            "expression": "MAX(Mineria_Riesgo_Financiero[f1_modelo])",
+            "formatString": "0.0000"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "Fact_Atenciones_fecha_sk",
+        "fromTable": "Fact_Atenciones",
+        "fromColumn": "fecha_sk",
+        "toTable": "Dim_Fecha",
+        "toColumn": "fecha_sk"
+      },
+      {
+        "name": "Fact_Atenciones_paciente_sk",
+        "fromTable": "Fact_Atenciones",
+        "fromColumn": "paciente_sk",
+        "toTable": "Dim_Paciente",
+        "toColumn": "paciente_sk"
+      },
+      {
+        "name": "Fact_Atenciones_aseguradora_sk",
+        "fromTable": "Fact_Atenciones",
+        "fromColumn": "aseguradora_sk",
+        "toTable": "Dim_Aseguradora",
+        "toColumn": "aseguradora_sk"
+      },
+      {
+        "name": "Fact_Atenciones_tipo_atencion_sk",
+        "fromTable": "Fact_Atenciones",
+        "fromColumn": "tipo_atencion_sk",
+        "toTable": "Dim_Tipo_Atencion",
+        "toColumn": "tipo_atencion_sk"
+      },
+      {
+        "name": "Fact_Atenciones_organizacion_sk",
+        "fromTable": "Fact_Atenciones",
+        "fromColumn": "organizacion_sk",
+        "toTable": "Dim_Organizacion",
+        "toColumn": "organizacion_sk"
+      },
+      {
+        "name": "Fact_Procedimientos_fecha_sk",
+        "fromTable": "Fact_Procedimientos",
+        "fromColumn": "fecha_sk",
+        "toTable": "Dim_Fecha",
+        "toColumn": "fecha_sk"
+      },
+      {
+        "name": "Fact_Procedimientos_paciente_sk",
+        "fromTable": "Fact_Procedimientos",
+        "fromColumn": "paciente_sk",
+        "toTable": "Dim_Paciente",
+        "toColumn": "paciente_sk"
+      },
+      {
+        "name": "Fact_Procedimientos_procedimiento_sk",
+        "fromTable": "Fact_Procedimientos",
+        "fromColumn": "procedimiento_sk",
+        "toTable": "Dim_Procedimiento",
+        "toColumn": "procedimiento_sk"
+      },
+      {
+        "name": "Fact_Procedimientos_aseguradora_sk",
+        "fromTable": "Fact_Procedimientos",
+        "fromColumn": "aseguradora_sk",
+        "toTable": "Dim_Aseguradora",
+        "toColumn": "aseguradora_sk"
+      },
+      {
+        "name": "Fact_Procedimientos_organizacion_sk",
+        "fromTable": "Fact_Procedimientos",
+        "fromColumn": "organizacion_sk",
+        "toTable": "Dim_Organizacion",
+        "toColumn": "organizacion_sk"
+      },
+      {
+        "name": "Mineria_Pronosticos_fecha_sk",
+        "fromTable": "Mineria_Pronosticos",
+        "fromColumn": "fecha_sk",
+        "toTable": "Dim_Fecha",
+        "toColumn": "fecha_sk"
+      },
+      {
+        "name": "Mineria_Segmentacion_Pacientes_paciente_sk",
+        "fromTable": "Mineria_Segmentacion_Pacientes",
+        "fromColumn": "paciente_sk",
+        "toTable": "Dim_Paciente",
+        "toColumn": "paciente_sk"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Dim_Fecha\", \"Dim_Paciente\", \"Dim_Aseguradora\", \"Dim_Tipo_Atencion\", \"Dim_Procedimiento\", \"Dim_Organizacion\", \"Fact_Atenciones\", \"Fact_Procedimientos\", \"Mineria_Pronosticos\", \"Mineria_Segmentacion_Pacientes\", \"Mineria_Riesgo_Financiero\"]"
+      }
+    ]
+  }
+}

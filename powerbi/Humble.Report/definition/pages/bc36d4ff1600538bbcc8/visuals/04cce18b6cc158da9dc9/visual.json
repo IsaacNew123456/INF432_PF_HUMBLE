@@ -1,0 +1,87 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "04cce18b6cc158da9dc9",
+  "position": {
+    "x": 24,
+    "y": 112,
+    "z": 100,
+    "height": 574,
+    "width": 608,
+    "tabOrder": 100
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Segmentacion_Pacientes"
+                    }
+                  },
+                  "Property": "nombre_segmento"
+                }
+              },
+              "queryRef": "Mineria_Segmentacion_Pacientes.nombre_segmento",
+              "nativeQueryRef": "nombre_segmento"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Segmentacion_Pacientes"
+                    }
+                  },
+                  "Property": "Pacientes"
+                }
+              },
+              "queryRef": "Mineria_Segmentacion_Pacientes.Pacientes",
+              "nativeQueryRef": "Pacientes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Segmentacion_Pacientes"
+                    }
+                  },
+                  "Property": "Reclamos por segmento (USD)"
+                }
+              },
+              "queryRef": "Mineria_Segmentacion_Pacientes.Reclamos por segmento (USD)",
+              "nativeQueryRef": "Reclamos por segmento (USD)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Perfiles de pacientes'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

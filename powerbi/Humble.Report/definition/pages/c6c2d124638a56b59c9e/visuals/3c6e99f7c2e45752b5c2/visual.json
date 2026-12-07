@@ -1,0 +1,95 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "3c6e99f7c2e45752b5c2",
+  "position": {
+    "x": 24,
+    "y": 112,
+    "z": 100,
+    "height": 574,
+    "width": 608,
+    "tabOrder": 100
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Pronosticos"
+                    }
+                  },
+                  "Property": "anio_mes"
+                }
+              },
+              "queryRef": "Mineria_Pronosticos.anio_mes",
+              "nativeQueryRef": "anio_mes"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Pronosticos"
+                    }
+                  },
+                  "Property": "Atenciones pronosticadas"
+                }
+              },
+              "queryRef": "Mineria_Pronosticos.Atenciones pronosticadas",
+              "nativeQueryRef": "Atenciones pronosticadas"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Pronosticos"
+                    }
+                  },
+                  "Property": "modelo"
+                }
+              },
+              "queryRef": "Mineria_Pronosticos.modelo",
+              "nativeQueryRef": "modelo"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pronóstico mensual por modelo'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "4432ebebbc4153f4b89f",
+  "position": {
+    "x": 648,
+    "y": 112,
+    "z": 200,
+    "height": 574,
+    "width": 608,
+    "tabOrder": 200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Riesgo_Financiero"
+                    }
+                  },
+                  "Property": "nivel_alerta"
+                }
+              },
+              "queryRef": "Mineria_Riesgo_Financiero.nivel_alerta",
+              "nativeQueryRef": "nivel_alerta"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Riesgo_Financiero"
+                    }
+                  },
+                  "Property": "Atenciones de prueba"
+                }
+              },
+              "queryRef": "Mineria_Riesgo_Financiero.Atenciones de prueba",
+              "nativeQueryRef": "Atenciones de prueba"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Mineria_Riesgo_Financiero"
+                    }
+                  },
+                  "Property": "F1 en prueba"
+                }
+              },
+              "queryRef": "Mineria_Riesgo_Financiero.F1 en prueba",
+              "nativeQueryRef": "F1 en prueba"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Alertas en prueba'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
