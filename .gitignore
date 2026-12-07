@@ -1,0 +1,27 @@
+# Python virtual environment & cache
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets & local config
+.env
+*.secrets
+
+# OS & editors
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# Power BI temp / cache
+*.pbix.bak
+
+# Power BI project machine-local state
+**/.pbi/
+# Interrupted diagnostic runs
+data/processed/ejecucion_etl_sqlserver.txt
+data/processed/segunda_carga_consecutiva.txt
+data/processed/reanudacion_plata_oro.txt
