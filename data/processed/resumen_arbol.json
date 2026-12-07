@@ -1,0 +1,36 @@
+{
+  "best_params": {
+    "clf__criterion": "gini",
+    "clf__max_depth": 8,
+    "clf__min_samples_leaf": 10
+  },
+  "prueba_desde": "2019-11-15",
+  "filas_prueba": 6519,
+  "accuracy": 0.8416935112747354,
+  "precision": 0.8540322580645161,
+  "recall": 0.8666121112929623,
+  "f1": 0.8602761982128351,
+  "roc_auc": 0.9335167334697504,
+  "confusion_matrix": [
+    [
+      2310,
+      543
+    ],
+    [
+      489,
+      3177
+    ]
+  ],
+  "top_features": {
+    "cat__payer_type_P\u00fablico": 0.8162453063107041,
+    "cat__encounter_class_OUTPATIENT": 0.058073030657509364,
+    "num__edad_al_ingreso": 0.025942332958444766,
+    "cat__payer_name_Blue Cross Blue Shield": 0.023119313643589795,
+    "cat__encounter_class_AMBULATORY": 0.016248563193958697,
+    "cat__payer_name_Dual Eligible": 0.014194287949251694,
+    "num__temp_mean_c": 0.007604346191576302,
+    "cat__encounter_class_URGENTCARE": 0.007517220573994997,
+    "num__anio": 0.007080294652971896,
+    "cat__gender_M": 0.006063788798217018
+  }
+}

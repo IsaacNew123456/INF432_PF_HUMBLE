@@ -1,0 +1,26 @@
+{
+  "arima_order": "(1, 0, 0)",
+  "arima_seasonal_order": "(0, 0, 0, 12)",
+  "ljung_box_p_lag12": 0.9873705666129744,
+  "comparacion": [
+    {
+      "Modelo": "Prophet (Meta + Feriados US)",
+      "RMSE_Prueba": 110.39,
+      "MAE_Prueba": 86.71,
+      "MAPE_Prueba_pct": 26.82
+    },
+    {
+      "Modelo": "ARIMA (1, 0, 0)x(0, 0, 0, 12)",
+      "RMSE_Prueba": 113.26,
+      "MAE_Prueba": 86.39,
+      "MAPE_Prueba_pct": 25.94
+    },
+    {
+      "Modelo": "Referencia (Na\u00efve Estacional)",
+      "RMSE_Prueba": 124.1,
+      "MAE_Prueba": 87.92,
+      "MAPE_Prueba_pct": 25.7
+    }
+  ],
+  "modelo_ganador": "Prophet"
+}

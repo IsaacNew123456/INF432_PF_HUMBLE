@@ -1,0 +1,76 @@
+{
+  "best_k": 5,
+  "silhouette_score": 0.2936708413627233,
+  "perfiles": [
+    {
+      "cluster_id": 0,
+      "nombre_segmento": "Cr\u00f3nicos de Alto Impacto",
+      "prioridad_clinica": "Alta",
+      "pacientes": 131,
+      "edad_prom": 61.396946564885496,
+      "atenciones_prom": 105.29770992366412,
+      "emergencias_prom": 13.625954198473282,
+      "costo_prom": 441180.64305343514,
+      "costo_total": 57794664.24,
+      "cobertura_prom": 27.665947053435115,
+      "pct_pacientes": 13.48,
+      "pct_gasto": 56.93
+    },
+    {
+      "cluster_id": 1,
+      "nombre_segmento": "Uso Frecuente / Moderado",
+      "prioridad_clinica": "Media",
+      "pacientes": 287,
+      "edad_prom": 85.602787456446,
+      "atenciones_prom": 26.473867595818817,
+      "emergencias_prom": 1.0975609756097562,
+      "costo_prom": 76340.08191637631,
+      "costo_total": 21909603.51,
+      "cobertura_prom": 61.75697991637631,
+      "pct_pacientes": 29.53,
+      "pct_gasto": 21.58
+    },
+    {
+      "cluster_id": 2,
+      "nombre_segmento": "Ambulatorio Regular",
+      "prioridad_clinica": "Baja",
+      "pacientes": 291,
+      "edad_prom": 56.72164948453608,
+      "atenciones_prom": 19.11340206185567,
+      "emergencias_prom": 0.5532646048109966,
+      "costo_prom": 72429.60285223367,
+      "costo_total": 21077014.43,
+      "cobertura_prom": 9.748906439862543,
+      "pct_pacientes": 29.94,
+      "pct_gasto": 20.76
+    },
+    {
+      "cluster_id": 3,
+      "nombre_segmento": "Baja Utilizaci\u00f3n",
+      "prioridad_clinica": "Baja",
+      "pacientes": 152,
+      "edad_prom": 81.86842105263158,
+      "atenciones_prom": 3.5328947368421053,
+      "emergencias_prom": 0.21052631578947367,
+      "costo_prom": 3800.6061184210525,
+      "costo_total": 577692.13,
+      "cobertura_prom": 62.4955497631579,
+      "pct_pacientes": 15.64,
+      "pct_gasto": 0.57
+    },
+    {
+      "cluster_id": 4,
+      "nombre_segmento": "Ocasional M\u00ednimo",
+      "prioridad_clinica": "Baja",
+      "pacientes": 111,
+      "edad_prom": 52.729729729729726,
+      "atenciones_prom": 2.8018018018018016,
+      "emergencias_prom": 0.2072072072072072,
+      "costo_prom": 1400.0109009009009,
+      "costo_total": 155401.21,
+      "cobertura_prom": 4.709108567567568,
+      "pct_pacientes": 11.42,
+      "pct_gasto": 0.15
+    }
+  ]
+}
