@@ -1,0 +1,3464 @@
+[
+  {
+    "date": "2010-12-31",
+    "localName": "New Year's Day",
+    "name": "New Year's Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2011-01-17",
+    "localName": "Martin Luther King, Jr. Day",
+    "name": "Martin Luther King, Jr. Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2011-02-12",
+    "localName": "Lincoln's Birthday",
+    "name": "Lincoln's Birthday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CA",
+      "US-CT",
+      "US-IL",
+      "US-IN",
+      "US-KY",
+      "US-MI",
+      "US-NY",
+      "US-MO",
+      "US-OH"
+    ],
+    "launchYear": null,
+    "types": [
+      "Observance"
+    ]
+  },
+  {
+    "date": "2011-02-21",
+    "localName": "Washington's Birthday",
+    "name": "Presidents Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2011-04-22",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CT",
+      "US-DE",
+      "US-HI",
+      "US-IN",
+      "US-KY",
+      "US-LA",
+      "US-NC",
+      "US-ND",
+      "US-NJ",
+      "US-TN"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2011-04-22",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-TX"
+    ],
+    "launchYear": null,
+    "types": [
+      "Optional"
+    ]
+  },
+  {
+    "date": "2011-05-08",
+    "localName": "Truman Day",
+    "name": "Truman Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-MO"
+    ],
+    "launchYear": null,
+    "types": [
+      "School",
+      "Authorities"
+    ]
+  },
+  {
+    "date": "2011-05-30",
+    "localName": "Memorial Day",
+    "name": "Memorial Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2011-07-04",
+    "localName": "Independence Day",
+    "name": "Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2011-09-05",
+    "localName": "Labor Day",
+    "name": "Labour Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2011-10-10",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AL",
+      "US-AZ",
+      "US-CO",
+      "US-CT",
+      "US-GA",
+      "US-ID",
+      "US-IL",
+      "US-IN",
+      "US-IA",
+      "US-KS",
+      "US-KY",
+      "US-LA",
+      "US-ME",
+      "US-MD",
+      "US-MA",
+      "US-MS",
+      "US-MO",
+      "US-MT",
+      "US-NE",
+      "US-NH",
+      "US-NJ",
+      "US-NM",
+      "US-NY",
+      "US-NC",
+      "US-OH",
+      "US-OK",
+      "US-PA",
+      "US-RI",
+      "US-SC",
+      "US-TN",
+      "US-UT",
+      "US-VA",
+      "US-WV"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2011-10-10",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Bank"
+    ]
+  },
+  {
+    "date": "2011-10-10",
+    "localName": "Indigenous Peoples' Day",
+    "name": "Indigenous Peoples' Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-HI",
+      "US-SD"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2011-11-11",
+    "localName": "Veterans Day",
+    "name": "Veterans Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2011-11-24",
+    "localName": "Thanksgiving Day",
+    "name": "Thanksgiving Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2011-12-26",
+    "localName": "Christmas Day",
+    "name": "Christmas Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2012-01-02",
+    "localName": "New Year's Day",
+    "name": "New Year's Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2012-01-16",
+    "localName": "Martin Luther King, Jr. Day",
+    "name": "Martin Luther King, Jr. Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2012-02-12",
+    "localName": "Lincoln's Birthday",
+    "name": "Lincoln's Birthday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CA",
+      "US-CT",
+      "US-IL",
+      "US-IN",
+      "US-KY",
+      "US-MI",
+      "US-NY",
+      "US-MO",
+      "US-OH"
+    ],
+    "launchYear": null,
+    "types": [
+      "Observance"
+    ]
+  },
+  {
+    "date": "2012-02-20",
+    "localName": "Washington's Birthday",
+    "name": "Presidents Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2012-04-06",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CT",
+      "US-DE",
+      "US-HI",
+      "US-IN",
+      "US-KY",
+      "US-LA",
+      "US-NC",
+      "US-ND",
+      "US-NJ",
+      "US-TN"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2012-04-06",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-TX"
+    ],
+    "launchYear": null,
+    "types": [
+      "Optional"
+    ]
+  },
+  {
+    "date": "2012-05-08",
+    "localName": "Truman Day",
+    "name": "Truman Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-MO"
+    ],
+    "launchYear": null,
+    "types": [
+      "School",
+      "Authorities"
+    ]
+  },
+  {
+    "date": "2012-05-28",
+    "localName": "Memorial Day",
+    "name": "Memorial Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2012-07-04",
+    "localName": "Independence Day",
+    "name": "Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2012-09-03",
+    "localName": "Labor Day",
+    "name": "Labour Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2012-10-08",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AL",
+      "US-AZ",
+      "US-CO",
+      "US-CT",
+      "US-GA",
+      "US-ID",
+      "US-IL",
+      "US-IN",
+      "US-IA",
+      "US-KS",
+      "US-KY",
+      "US-LA",
+      "US-ME",
+      "US-MD",
+      "US-MA",
+      "US-MS",
+      "US-MO",
+      "US-MT",
+      "US-NE",
+      "US-NH",
+      "US-NJ",
+      "US-NM",
+      "US-NY",
+      "US-NC",
+      "US-OH",
+      "US-OK",
+      "US-PA",
+      "US-RI",
+      "US-SC",
+      "US-TN",
+      "US-UT",
+      "US-VA",
+      "US-WV"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2012-10-08",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Bank"
+    ]
+  },
+  {
+    "date": "2012-10-08",
+    "localName": "Indigenous Peoples' Day",
+    "name": "Indigenous Peoples' Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-HI",
+      "US-SD"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2012-11-12",
+    "localName": "Veterans Day",
+    "name": "Veterans Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2012-11-22",
+    "localName": "Thanksgiving Day",
+    "name": "Thanksgiving Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2012-12-25",
+    "localName": "Christmas Day",
+    "name": "Christmas Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2013-01-01",
+    "localName": "New Year's Day",
+    "name": "New Year's Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2013-01-21",
+    "localName": "Martin Luther King, Jr. Day",
+    "name": "Martin Luther King, Jr. Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2013-02-12",
+    "localName": "Lincoln's Birthday",
+    "name": "Lincoln's Birthday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CA",
+      "US-CT",
+      "US-IL",
+      "US-IN",
+      "US-KY",
+      "US-MI",
+      "US-NY",
+      "US-MO",
+      "US-OH"
+    ],
+    "launchYear": null,
+    "types": [
+      "Observance"
+    ]
+  },
+  {
+    "date": "2013-02-18",
+    "localName": "Washington's Birthday",
+    "name": "Presidents Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2013-03-29",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CT",
+      "US-DE",
+      "US-HI",
+      "US-IN",
+      "US-KY",
+      "US-LA",
+      "US-NC",
+      "US-ND",
+      "US-NJ",
+      "US-TN"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2013-03-29",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-TX"
+    ],
+    "launchYear": null,
+    "types": [
+      "Optional"
+    ]
+  },
+  {
+    "date": "2013-05-08",
+    "localName": "Truman Day",
+    "name": "Truman Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-MO"
+    ],
+    "launchYear": null,
+    "types": [
+      "School",
+      "Authorities"
+    ]
+  },
+  {
+    "date": "2013-05-27",
+    "localName": "Memorial Day",
+    "name": "Memorial Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2013-07-04",
+    "localName": "Independence Day",
+    "name": "Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2013-09-02",
+    "localName": "Labor Day",
+    "name": "Labour Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2013-10-14",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AL",
+      "US-AZ",
+      "US-CO",
+      "US-CT",
+      "US-GA",
+      "US-ID",
+      "US-IL",
+      "US-IN",
+      "US-IA",
+      "US-KS",
+      "US-KY",
+      "US-LA",
+      "US-ME",
+      "US-MD",
+      "US-MA",
+      "US-MS",
+      "US-MO",
+      "US-MT",
+      "US-NE",
+      "US-NH",
+      "US-NJ",
+      "US-NM",
+      "US-NY",
+      "US-NC",
+      "US-OH",
+      "US-OK",
+      "US-PA",
+      "US-RI",
+      "US-SC",
+      "US-TN",
+      "US-UT",
+      "US-VA",
+      "US-WV"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2013-10-14",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Bank"
+    ]
+  },
+  {
+    "date": "2013-10-14",
+    "localName": "Indigenous Peoples' Day",
+    "name": "Indigenous Peoples' Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-HI",
+      "US-SD"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2013-11-11",
+    "localName": "Veterans Day",
+    "name": "Veterans Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2013-11-28",
+    "localName": "Thanksgiving Day",
+    "name": "Thanksgiving Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2013-12-25",
+    "localName": "Christmas Day",
+    "name": "Christmas Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2014-01-01",
+    "localName": "New Year's Day",
+    "name": "New Year's Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2014-01-20",
+    "localName": "Martin Luther King, Jr. Day",
+    "name": "Martin Luther King, Jr. Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2014-02-12",
+    "localName": "Lincoln's Birthday",
+    "name": "Lincoln's Birthday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CA",
+      "US-CT",
+      "US-IL",
+      "US-IN",
+      "US-KY",
+      "US-MI",
+      "US-NY",
+      "US-MO",
+      "US-OH"
+    ],
+    "launchYear": null,
+    "types": [
+      "Observance"
+    ]
+  },
+  {
+    "date": "2014-02-17",
+    "localName": "Washington's Birthday",
+    "name": "Presidents Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2014-04-18",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CT",
+      "US-DE",
+      "US-HI",
+      "US-IN",
+      "US-KY",
+      "US-LA",
+      "US-NC",
+      "US-ND",
+      "US-NJ",
+      "US-TN"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2014-04-18",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-TX"
+    ],
+    "launchYear": null,
+    "types": [
+      "Optional"
+    ]
+  },
+  {
+    "date": "2014-05-08",
+    "localName": "Truman Day",
+    "name": "Truman Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-MO"
+    ],
+    "launchYear": null,
+    "types": [
+      "School",
+      "Authorities"
+    ]
+  },
+  {
+    "date": "2014-05-26",
+    "localName": "Memorial Day",
+    "name": "Memorial Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2014-07-04",
+    "localName": "Independence Day",
+    "name": "Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2014-09-01",
+    "localName": "Labor Day",
+    "name": "Labour Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2014-10-13",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AL",
+      "US-AZ",
+      "US-CO",
+      "US-CT",
+      "US-GA",
+      "US-ID",
+      "US-IL",
+      "US-IN",
+      "US-IA",
+      "US-KS",
+      "US-KY",
+      "US-LA",
+      "US-ME",
+      "US-MD",
+      "US-MA",
+      "US-MS",
+      "US-MO",
+      "US-MT",
+      "US-NE",
+      "US-NH",
+      "US-NJ",
+      "US-NM",
+      "US-NY",
+      "US-NC",
+      "US-OH",
+      "US-OK",
+      "US-PA",
+      "US-RI",
+      "US-SC",
+      "US-TN",
+      "US-UT",
+      "US-VA",
+      "US-WV"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2014-10-13",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Bank"
+    ]
+  },
+  {
+    "date": "2014-10-13",
+    "localName": "Indigenous Peoples' Day",
+    "name": "Indigenous Peoples' Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-HI",
+      "US-SD"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2014-11-11",
+    "localName": "Veterans Day",
+    "name": "Veterans Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2014-11-27",
+    "localName": "Thanksgiving Day",
+    "name": "Thanksgiving Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2014-12-25",
+    "localName": "Christmas Day",
+    "name": "Christmas Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2015-01-01",
+    "localName": "New Year's Day",
+    "name": "New Year's Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2015-01-19",
+    "localName": "Martin Luther King, Jr. Day",
+    "name": "Martin Luther King, Jr. Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2015-02-12",
+    "localName": "Lincoln's Birthday",
+    "name": "Lincoln's Birthday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CA",
+      "US-CT",
+      "US-IL",
+      "US-IN",
+      "US-KY",
+      "US-MI",
+      "US-NY",
+      "US-MO",
+      "US-OH"
+    ],
+    "launchYear": null,
+    "types": [
+      "Observance"
+    ]
+  },
+  {
+    "date": "2015-02-16",
+    "localName": "Washington's Birthday",
+    "name": "Presidents Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2015-04-03",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CT",
+      "US-DE",
+      "US-HI",
+      "US-IN",
+      "US-KY",
+      "US-LA",
+      "US-NC",
+      "US-ND",
+      "US-NJ",
+      "US-TN"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2015-04-03",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-TX"
+    ],
+    "launchYear": null,
+    "types": [
+      "Optional"
+    ]
+  },
+  {
+    "date": "2015-05-08",
+    "localName": "Truman Day",
+    "name": "Truman Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-MO"
+    ],
+    "launchYear": null,
+    "types": [
+      "School",
+      "Authorities"
+    ]
+  },
+  {
+    "date": "2015-05-25",
+    "localName": "Memorial Day",
+    "name": "Memorial Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2015-07-03",
+    "localName": "Independence Day",
+    "name": "Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2015-09-07",
+    "localName": "Labor Day",
+    "name": "Labour Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2015-10-12",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AL",
+      "US-AZ",
+      "US-CO",
+      "US-CT",
+      "US-GA",
+      "US-ID",
+      "US-IL",
+      "US-IN",
+      "US-IA",
+      "US-KS",
+      "US-KY",
+      "US-LA",
+      "US-ME",
+      "US-MD",
+      "US-MA",
+      "US-MS",
+      "US-MO",
+      "US-MT",
+      "US-NE",
+      "US-NH",
+      "US-NJ",
+      "US-NM",
+      "US-NY",
+      "US-NC",
+      "US-OH",
+      "US-OK",
+      "US-PA",
+      "US-RI",
+      "US-SC",
+      "US-TN",
+      "US-UT",
+      "US-VA",
+      "US-WV"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2015-10-12",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Bank"
+    ]
+  },
+  {
+    "date": "2015-10-12",
+    "localName": "Indigenous Peoples' Day",
+    "name": "Indigenous Peoples' Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AK",
+      "US-HI",
+      "US-SD"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2015-11-11",
+    "localName": "Veterans Day",
+    "name": "Veterans Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2015-11-26",
+    "localName": "Thanksgiving Day",
+    "name": "Thanksgiving Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2015-12-25",
+    "localName": "Christmas Day",
+    "name": "Christmas Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2016-01-01",
+    "localName": "New Year's Day",
+    "name": "New Year's Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2016-01-18",
+    "localName": "Martin Luther King, Jr. Day",
+    "name": "Martin Luther King, Jr. Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2016-02-12",
+    "localName": "Lincoln's Birthday",
+    "name": "Lincoln's Birthday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CA",
+      "US-CT",
+      "US-IL",
+      "US-IN",
+      "US-KY",
+      "US-MI",
+      "US-NY",
+      "US-MO",
+      "US-OH"
+    ],
+    "launchYear": null,
+    "types": [
+      "Observance"
+    ]
+  },
+  {
+    "date": "2016-02-15",
+    "localName": "Washington's Birthday",
+    "name": "Presidents Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2016-03-25",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CT",
+      "US-DE",
+      "US-HI",
+      "US-IN",
+      "US-KY",
+      "US-LA",
+      "US-NC",
+      "US-ND",
+      "US-NJ",
+      "US-TN"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2016-03-25",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-TX"
+    ],
+    "launchYear": null,
+    "types": [
+      "Optional"
+    ]
+  },
+  {
+    "date": "2016-05-08",
+    "localName": "Truman Day",
+    "name": "Truman Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-MO"
+    ],
+    "launchYear": null,
+    "types": [
+      "School",
+      "Authorities"
+    ]
+  },
+  {
+    "date": "2016-05-30",
+    "localName": "Memorial Day",
+    "name": "Memorial Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2016-07-04",
+    "localName": "Independence Day",
+    "name": "Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2016-09-05",
+    "localName": "Labor Day",
+    "name": "Labour Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2016-10-10",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AL",
+      "US-AZ",
+      "US-CO",
+      "US-CT",
+      "US-GA",
+      "US-ID",
+      "US-IL",
+      "US-IN",
+      "US-IA",
+      "US-KS",
+      "US-KY",
+      "US-LA",
+      "US-ME",
+      "US-MD",
+      "US-MA",
+      "US-MS",
+      "US-MO",
+      "US-MT",
+      "US-NE",
+      "US-NH",
+      "US-NJ",
+      "US-NM",
+      "US-NY",
+      "US-NC",
+      "US-OH",
+      "US-OK",
+      "US-PA",
+      "US-RI",
+      "US-SC",
+      "US-TN",
+      "US-UT",
+      "US-VA",
+      "US-WV"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2016-10-10",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Bank"
+    ]
+  },
+  {
+    "date": "2016-10-10",
+    "localName": "Indigenous Peoples' Day",
+    "name": "Indigenous Peoples' Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AK",
+      "US-HI",
+      "US-MN",
+      "US-SD",
+      "US-VT"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2016-11-11",
+    "localName": "Veterans Day",
+    "name": "Veterans Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2016-11-24",
+    "localName": "Thanksgiving Day",
+    "name": "Thanksgiving Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2016-12-26",
+    "localName": "Christmas Day",
+    "name": "Christmas Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2017-01-02",
+    "localName": "New Year's Day",
+    "name": "New Year's Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2017-01-16",
+    "localName": "Martin Luther King, Jr. Day",
+    "name": "Martin Luther King, Jr. Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2017-02-12",
+    "localName": "Lincoln's Birthday",
+    "name": "Lincoln's Birthday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CA",
+      "US-CT",
+      "US-IL",
+      "US-IN",
+      "US-KY",
+      "US-MI",
+      "US-NY",
+      "US-MO",
+      "US-OH"
+    ],
+    "launchYear": null,
+    "types": [
+      "Observance"
+    ]
+  },
+  {
+    "date": "2017-02-20",
+    "localName": "Washington's Birthday",
+    "name": "Presidents Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2017-04-14",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CT",
+      "US-DE",
+      "US-HI",
+      "US-IN",
+      "US-KY",
+      "US-LA",
+      "US-NC",
+      "US-ND",
+      "US-NJ",
+      "US-TN"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2017-04-14",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-TX"
+    ],
+    "launchYear": null,
+    "types": [
+      "Optional"
+    ]
+  },
+  {
+    "date": "2017-05-08",
+    "localName": "Truman Day",
+    "name": "Truman Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-MO"
+    ],
+    "launchYear": null,
+    "types": [
+      "School",
+      "Authorities"
+    ]
+  },
+  {
+    "date": "2017-05-29",
+    "localName": "Memorial Day",
+    "name": "Memorial Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2017-07-04",
+    "localName": "Independence Day",
+    "name": "Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2017-09-04",
+    "localName": "Labor Day",
+    "name": "Labour Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2017-10-09",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AL",
+      "US-AZ",
+      "US-CO",
+      "US-CT",
+      "US-GA",
+      "US-ID",
+      "US-IL",
+      "US-IN",
+      "US-IA",
+      "US-KS",
+      "US-KY",
+      "US-LA",
+      "US-ME",
+      "US-MD",
+      "US-MA",
+      "US-MS",
+      "US-MO",
+      "US-MT",
+      "US-NE",
+      "US-NH",
+      "US-NJ",
+      "US-NM",
+      "US-NY",
+      "US-NC",
+      "US-OH",
+      "US-OK",
+      "US-PA",
+      "US-RI",
+      "US-SC",
+      "US-TN",
+      "US-UT",
+      "US-VA",
+      "US-WV"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2017-10-09",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Bank"
+    ]
+  },
+  {
+    "date": "2017-10-09",
+    "localName": "Indigenous Peoples' Day",
+    "name": "Indigenous Peoples' Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AK",
+      "US-HI",
+      "US-MN",
+      "US-SD",
+      "US-VT"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2017-11-10",
+    "localName": "Veterans Day",
+    "name": "Veterans Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2017-11-23",
+    "localName": "Thanksgiving Day",
+    "name": "Thanksgiving Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2017-12-25",
+    "localName": "Christmas Day",
+    "name": "Christmas Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2018-01-01",
+    "localName": "New Year's Day",
+    "name": "New Year's Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2018-01-15",
+    "localName": "Martin Luther King, Jr. Day",
+    "name": "Martin Luther King, Jr. Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2018-02-12",
+    "localName": "Lincoln's Birthday",
+    "name": "Lincoln's Birthday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CA",
+      "US-CT",
+      "US-IL",
+      "US-IN",
+      "US-KY",
+      "US-MI",
+      "US-NY",
+      "US-MO",
+      "US-OH"
+    ],
+    "launchYear": null,
+    "types": [
+      "Observance"
+    ]
+  },
+  {
+    "date": "2018-02-19",
+    "localName": "Washington's Birthday",
+    "name": "Presidents Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2018-03-30",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CT",
+      "US-DE",
+      "US-HI",
+      "US-IN",
+      "US-KY",
+      "US-LA",
+      "US-NC",
+      "US-ND",
+      "US-NJ",
+      "US-TN"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2018-03-30",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-TX"
+    ],
+    "launchYear": null,
+    "types": [
+      "Optional"
+    ]
+  },
+  {
+    "date": "2018-05-08",
+    "localName": "Truman Day",
+    "name": "Truman Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-MO"
+    ],
+    "launchYear": null,
+    "types": [
+      "School",
+      "Authorities"
+    ]
+  },
+  {
+    "date": "2018-05-28",
+    "localName": "Memorial Day",
+    "name": "Memorial Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2018-07-04",
+    "localName": "Independence Day",
+    "name": "Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2018-09-03",
+    "localName": "Labor Day",
+    "name": "Labour Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2018-10-08",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AL",
+      "US-AZ",
+      "US-CO",
+      "US-CT",
+      "US-GA",
+      "US-ID",
+      "US-IL",
+      "US-IN",
+      "US-IA",
+      "US-KS",
+      "US-KY",
+      "US-LA",
+      "US-ME",
+      "US-MD",
+      "US-MA",
+      "US-MS",
+      "US-MO",
+      "US-MT",
+      "US-NE",
+      "US-NH",
+      "US-NJ",
+      "US-NM",
+      "US-NY",
+      "US-NC",
+      "US-OH",
+      "US-OK",
+      "US-PA",
+      "US-RI",
+      "US-SC",
+      "US-TN",
+      "US-UT",
+      "US-VA",
+      "US-WV"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2018-10-08",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Bank"
+    ]
+  },
+  {
+    "date": "2018-10-08",
+    "localName": "Indigenous Peoples' Day",
+    "name": "Indigenous Peoples' Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AK",
+      "US-HI",
+      "US-IA",
+      "US-MN",
+      "US-NC",
+      "US-SD",
+      "US-VT"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2018-11-12",
+    "localName": "Veterans Day",
+    "name": "Veterans Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2018-11-22",
+    "localName": "Thanksgiving Day",
+    "name": "Thanksgiving Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2018-12-25",
+    "localName": "Christmas Day",
+    "name": "Christmas Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2019-01-01",
+    "localName": "New Year's Day",
+    "name": "New Year's Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2019-01-21",
+    "localName": "Martin Luther King, Jr. Day",
+    "name": "Martin Luther King, Jr. Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2019-02-12",
+    "localName": "Lincoln's Birthday",
+    "name": "Lincoln's Birthday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CA",
+      "US-CT",
+      "US-IL",
+      "US-IN",
+      "US-KY",
+      "US-MI",
+      "US-NY",
+      "US-MO",
+      "US-OH"
+    ],
+    "launchYear": null,
+    "types": [
+      "Observance"
+    ]
+  },
+  {
+    "date": "2019-02-18",
+    "localName": "Washington's Birthday",
+    "name": "Presidents Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2019-04-19",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CT",
+      "US-DE",
+      "US-HI",
+      "US-IN",
+      "US-KY",
+      "US-LA",
+      "US-NC",
+      "US-ND",
+      "US-NJ",
+      "US-TN"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2019-04-19",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-TX"
+    ],
+    "launchYear": null,
+    "types": [
+      "Optional"
+    ]
+  },
+  {
+    "date": "2019-05-08",
+    "localName": "Truman Day",
+    "name": "Truman Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-MO"
+    ],
+    "launchYear": null,
+    "types": [
+      "School",
+      "Authorities"
+    ]
+  },
+  {
+    "date": "2019-05-27",
+    "localName": "Memorial Day",
+    "name": "Memorial Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2019-07-04",
+    "localName": "Independence Day",
+    "name": "Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2019-09-02",
+    "localName": "Labor Day",
+    "name": "Labour Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2019-10-14",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AL",
+      "US-AZ",
+      "US-CO",
+      "US-CT",
+      "US-GA",
+      "US-ID",
+      "US-IL",
+      "US-IN",
+      "US-IA",
+      "US-KS",
+      "US-KY",
+      "US-LA",
+      "US-ME",
+      "US-MD",
+      "US-MA",
+      "US-MS",
+      "US-MO",
+      "US-MT",
+      "US-NE",
+      "US-NH",
+      "US-NJ",
+      "US-NM",
+      "US-NY",
+      "US-NC",
+      "US-OH",
+      "US-OK",
+      "US-PA",
+      "US-RI",
+      "US-SC",
+      "US-TN",
+      "US-UT",
+      "US-VA",
+      "US-WV"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2019-10-14",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Bank"
+    ]
+  },
+  {
+    "date": "2019-10-14",
+    "localName": "Indigenous Peoples' Day",
+    "name": "Indigenous Peoples' Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AK",
+      "US-AL",
+      "US-CA",
+      "US-HI",
+      "US-IA",
+      "US-LA",
+      "US-ME",
+      "US-MI",
+      "US-MN",
+      "US-NC",
+      "US-NM",
+      "US-OK",
+      "US-SD",
+      "US-VT",
+      "US-WI"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2019-11-11",
+    "localName": "Veterans Day",
+    "name": "Veterans Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2019-11-28",
+    "localName": "Thanksgiving Day",
+    "name": "Thanksgiving Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2019-12-25",
+    "localName": "Christmas Day",
+    "name": "Christmas Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2020-01-01",
+    "localName": "New Year's Day",
+    "name": "New Year's Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2020-01-20",
+    "localName": "Martin Luther King, Jr. Day",
+    "name": "Martin Luther King, Jr. Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2020-02-12",
+    "localName": "Lincoln's Birthday",
+    "name": "Lincoln's Birthday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CA",
+      "US-CT",
+      "US-IL",
+      "US-IN",
+      "US-KY",
+      "US-MI",
+      "US-NY",
+      "US-MO",
+      "US-OH"
+    ],
+    "launchYear": null,
+    "types": [
+      "Observance"
+    ]
+  },
+  {
+    "date": "2020-02-17",
+    "localName": "Washington's Birthday",
+    "name": "Presidents Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2020-04-10",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CT",
+      "US-DE",
+      "US-HI",
+      "US-IN",
+      "US-KY",
+      "US-LA",
+      "US-NC",
+      "US-ND",
+      "US-NJ",
+      "US-TN"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2020-04-10",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-TX"
+    ],
+    "launchYear": null,
+    "types": [
+      "Optional"
+    ]
+  },
+  {
+    "date": "2020-05-08",
+    "localName": "Truman Day",
+    "name": "Truman Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-MO"
+    ],
+    "launchYear": null,
+    "types": [
+      "School",
+      "Authorities"
+    ]
+  },
+  {
+    "date": "2020-05-25",
+    "localName": "Memorial Day",
+    "name": "Memorial Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2020-07-03",
+    "localName": "Independence Day",
+    "name": "Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2020-09-07",
+    "localName": "Labor Day",
+    "name": "Labour Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2020-10-12",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AL",
+      "US-AZ",
+      "US-CO",
+      "US-CT",
+      "US-GA",
+      "US-ID",
+      "US-IL",
+      "US-IN",
+      "US-IA",
+      "US-KS",
+      "US-KY",
+      "US-LA",
+      "US-ME",
+      "US-MD",
+      "US-MA",
+      "US-MS",
+      "US-MO",
+      "US-MT",
+      "US-NE",
+      "US-NH",
+      "US-NJ",
+      "US-NM",
+      "US-NY",
+      "US-NC",
+      "US-OH",
+      "US-OK",
+      "US-PA",
+      "US-RI",
+      "US-SC",
+      "US-TN",
+      "US-UT",
+      "US-VA",
+      "US-WV"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2020-10-12",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Bank"
+    ]
+  },
+  {
+    "date": "2020-10-12",
+    "localName": "Indigenous Peoples' Day",
+    "name": "Indigenous Peoples' Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AK",
+      "US-AL",
+      "US-CA",
+      "US-HI",
+      "US-IA",
+      "US-LA",
+      "US-ME",
+      "US-MI",
+      "US-MN",
+      "US-NC",
+      "US-NE",
+      "US-NM",
+      "US-OK",
+      "US-SD",
+      "US-VA",
+      "US-VT",
+      "US-WI"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2020-11-11",
+    "localName": "Veterans Day",
+    "name": "Veterans Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2020-11-26",
+    "localName": "Thanksgiving Day",
+    "name": "Thanksgiving Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2020-12-25",
+    "localName": "Christmas Day",
+    "name": "Christmas Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2021-01-01",
+    "localName": "New Year's Day",
+    "name": "New Year's Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2021-01-18",
+    "localName": "Martin Luther King, Jr. Day",
+    "name": "Martin Luther King, Jr. Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2021-02-12",
+    "localName": "Lincoln's Birthday",
+    "name": "Lincoln's Birthday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CA",
+      "US-CT",
+      "US-IL",
+      "US-IN",
+      "US-KY",
+      "US-MI",
+      "US-NY",
+      "US-MO",
+      "US-OH"
+    ],
+    "launchYear": null,
+    "types": [
+      "Observance"
+    ]
+  },
+  {
+    "date": "2021-02-15",
+    "localName": "Washington's Birthday",
+    "name": "Presidents Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2021-04-02",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CT",
+      "US-DE",
+      "US-HI",
+      "US-IN",
+      "US-KY",
+      "US-LA",
+      "US-NC",
+      "US-ND",
+      "US-NJ",
+      "US-TN"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2021-04-02",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-TX"
+    ],
+    "launchYear": null,
+    "types": [
+      "Optional"
+    ]
+  },
+  {
+    "date": "2021-05-08",
+    "localName": "Truman Day",
+    "name": "Truman Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-MO"
+    ],
+    "launchYear": null,
+    "types": [
+      "School",
+      "Authorities"
+    ]
+  },
+  {
+    "date": "2021-05-31",
+    "localName": "Memorial Day",
+    "name": "Memorial Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2021-06-18",
+    "localName": "Juneteenth National Independence Day",
+    "name": "Juneteenth National Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2021-07-05",
+    "localName": "Independence Day",
+    "name": "Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2021-09-06",
+    "localName": "Labor Day",
+    "name": "Labour Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2021-10-11",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AL",
+      "US-AZ",
+      "US-CO",
+      "US-CT",
+      "US-GA",
+      "US-ID",
+      "US-IL",
+      "US-IN",
+      "US-IA",
+      "US-KS",
+      "US-KY",
+      "US-LA",
+      "US-ME",
+      "US-MD",
+      "US-MA",
+      "US-MS",
+      "US-MO",
+      "US-MT",
+      "US-NE",
+      "US-NH",
+      "US-NJ",
+      "US-NM",
+      "US-NY",
+      "US-NC",
+      "US-OH",
+      "US-OK",
+      "US-PA",
+      "US-RI",
+      "US-SC",
+      "US-TN",
+      "US-UT",
+      "US-VA",
+      "US-WV"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2021-10-11",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Bank"
+    ]
+  },
+  {
+    "date": "2021-10-11",
+    "localName": "Indigenous Peoples' Day",
+    "name": "Indigenous Peoples' Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AK",
+      "US-AL",
+      "US-CA",
+      "US-HI",
+      "US-IA",
+      "US-LA",
+      "US-ME",
+      "US-MI",
+      "US-MN",
+      "US-NC",
+      "US-NE",
+      "US-NM",
+      "US-OK",
+      "US-OR",
+      "US-SD",
+      "US-TX",
+      "US-VA",
+      "US-VT",
+      "US-WI"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2021-11-11",
+    "localName": "Veterans Day",
+    "name": "Veterans Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2021-11-25",
+    "localName": "Thanksgiving Day",
+    "name": "Thanksgiving Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2021-12-24",
+    "localName": "Christmas Day",
+    "name": "Christmas Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2021-12-31",
+    "localName": "New Year's Day",
+    "name": "New Year's Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2022-01-17",
+    "localName": "Martin Luther King, Jr. Day",
+    "name": "Martin Luther King, Jr. Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2022-02-12",
+    "localName": "Lincoln's Birthday",
+    "name": "Lincoln's Birthday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CA",
+      "US-CT",
+      "US-IL",
+      "US-IN",
+      "US-KY",
+      "US-MI",
+      "US-NY",
+      "US-MO",
+      "US-OH"
+    ],
+    "launchYear": null,
+    "types": [
+      "Observance"
+    ]
+  },
+  {
+    "date": "2022-02-21",
+    "localName": "Washington's Birthday",
+    "name": "Presidents Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2022-04-15",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-CT",
+      "US-DE",
+      "US-HI",
+      "US-IN",
+      "US-KY",
+      "US-LA",
+      "US-NC",
+      "US-ND",
+      "US-NJ",
+      "US-TN"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2022-04-15",
+    "localName": "Good Friday",
+    "name": "Good Friday",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-TX"
+    ],
+    "launchYear": null,
+    "types": [
+      "Optional"
+    ]
+  },
+  {
+    "date": "2022-05-08",
+    "localName": "Truman Day",
+    "name": "Truman Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-MO"
+    ],
+    "launchYear": null,
+    "types": [
+      "School",
+      "Authorities"
+    ]
+  },
+  {
+    "date": "2022-05-30",
+    "localName": "Memorial Day",
+    "name": "Memorial Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2022-06-20",
+    "localName": "Juneteenth National Independence Day",
+    "name": "Juneteenth National Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2022-07-04",
+    "localName": "Independence Day",
+    "name": "Independence Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2022-09-05",
+    "localName": "Labor Day",
+    "name": "Labour Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2022-10-10",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AL",
+      "US-AZ",
+      "US-CO",
+      "US-CT",
+      "US-GA",
+      "US-ID",
+      "US-IL",
+      "US-IN",
+      "US-IA",
+      "US-KS",
+      "US-KY",
+      "US-LA",
+      "US-ME",
+      "US-MD",
+      "US-MA",
+      "US-MS",
+      "US-MO",
+      "US-MT",
+      "US-NE",
+      "US-NH",
+      "US-NJ",
+      "US-NM",
+      "US-NY",
+      "US-NC",
+      "US-OH",
+      "US-OK",
+      "US-PA",
+      "US-RI",
+      "US-SC",
+      "US-TN",
+      "US-UT",
+      "US-VA",
+      "US-WV"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2022-10-10",
+    "localName": "Columbus Day",
+    "name": "Columbus Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Bank"
+    ]
+  },
+  {
+    "date": "2022-10-10",
+    "localName": "Indigenous Peoples' Day",
+    "name": "Indigenous Peoples' Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": false,
+    "counties": [
+      "US-AK",
+      "US-AL",
+      "US-CA",
+      "US-HI",
+      "US-IA",
+      "US-LA",
+      "US-ME",
+      "US-MI",
+      "US-MN",
+      "US-NC",
+      "US-NE",
+      "US-NM",
+      "US-OK",
+      "US-OR",
+      "US-SD",
+      "US-TX",
+      "US-VA",
+      "US-VT",
+      "US-WI"
+    ],
+    "launchYear": null,
+    "types": [
+      "Public"
+    ]
+  },
+  {
+    "date": "2022-11-11",
+    "localName": "Veterans Day",
+    "name": "Veterans Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2022-11-24",
+    "localName": "Thanksgiving Day",
+    "name": "Thanksgiving Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  },
+  {
+    "date": "2022-12-26",
+    "localName": "Christmas Day",
+    "name": "Christmas Day",
+    "countryCode": "US",
+    "fixed": false,
+    "global": true,
+    "counties": null,
+    "launchYear": null,
+    "types": [
+      "Public",
+      "Bank"
+    ]
+  }
+]

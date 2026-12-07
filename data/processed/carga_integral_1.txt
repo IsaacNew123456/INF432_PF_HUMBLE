@@ -1,0 +1,37 @@
+﻿=== 1. Creando base de datos, esquemas y tablas de control ===
+Changed database context to 'master'.
+Changed database context to 'DW_Humble_Final'.
+Changed database context to 'DW_Humble_Final'.
+=== 2. Creando tablas y SP de capa Bronce ===
+Changed database context to 'DW_Humble_Final'.
+Changed database context to 'DW_Humble_Final'.
+=== 3. Creando tablas y SP de capa Plata ===
+Changed database context to 'DW_Humble_Final'.
+Changed database context to 'DW_Humble_Final'.
+=== 4. Creando modelo estrella, SP, índices y vistas de capa Oro ===
+Changed database context to 'DW_Humble_Final'.
+Changed database context to 'DW_Humble_Final'.
+Changed database context to 'DW_Humble_Final'.
+=== 5. Ejecutando flujo ETL completo: Bronce -> Plata -> Oro ===
+Changed database context to 'DW_Humble_Final'.
+=== 6. Resumen de cifras de control de la última ejecución ===
+capa                 entidad                                                                                              filas_leidas filas_rechazadas filas_cargadas suma_origen          suma_destino         diferencia           
+-------------------- ---------------------------------------------------------------------------------------------------- ------------ ---------------- -------------- -------------------- -------------------- ---------------------
+BRONZE               bronze.patients                                                                                               974                0            974                  .00                  .00                   .00
+BRONZE               bronze.payers                                                                                                  10                0             10                  .00                  .00                   .00
+BRONZE               bronze.organizations                                                                                            1                0              1                  .00                  .00                   .00
+BRONZE               bronze.encounters                                                                                           27891                0          27891         101514375.52         101514375.52                   .00
+BRONZE               bronze.procedures                                                                                           47701                0          47701         105517711.00         105517711.00                   .00
+BRONZE               bronze.us_holidays                                                                                            194                0            194                  .00                  .00                   .00
+BRONZE               bronze.boston_weather                                                                                        4383                0           4383                  .00                  .00                   .00
+SILVER               silver.patients                                                                                               974                0            974                  .00                  .00                   .00
+SILVER               silver.payers                                                                                                  10                0             10                  .00                  .00                   .00
+SILVER               silver.organizations                                                                                            1                0              1                  .00                  .00                   .00
+SILVER               silver.encounters                                                                                           27891               89          27802         101514375.52         101514375.52                   .00
+SILVER               silver.procedures                                                                                           47701               46          47655         105079927.00         105079927.00                   .00
+SILVER               silver.us_holidays                                                                                            194               73            121                  .00                  .00                   .00
+SILVER               silver.boston_weather                                                                                        4383                0           4383                  .00                  .00                   .00
+GOLD                 gold.Fact_Atenciones                                                                                        27802                0          27802         101514375.52         101514375.52                   .00
+GOLD                 gold.Fact_Procedimientos                                                                                    47655                0          47655         105079927.00         105079927.00                   .00
+
+(16 rows affected)
